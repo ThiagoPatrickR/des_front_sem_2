@@ -1,0 +1,937 @@
+# Soluções dos Exercícios HTML
+
+## Create Directory: basics
+
+### Exercise 1: Create a Simple Web Page
+```html
+<!-- simple-page.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to My Web Page</title>
+</head>
+<body>
+    <h1>Hello, World!</h1>
+    <p>Meu nome é [Seu Nome] e sou estudante de desenvolvimento web front-end. Esta é minha primeira página HTML criada durante o curso.</p>
+</body>
+</html>
+```
+
+### Exercise 2: Text Formatting
+```html
+<!-- text-formatting-page.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Formatting Examples</title>
+</head>
+<body>
+    <h1>Text Formatting</h1>
+    <p>Este parágrafo demonstra diferentes tipos de formatação de texto. <b>Esta frase está em negrito usando a tag b.</b> <i>Esta frase está em itálico usando a tag i.</i> <strong>Esta frase está destacada com importância usando a tag strong.</strong></p>
+</body>
+</html>
+```
+
+### Exercise 3: Citations and Definitions
+```html
+<!-- citations-definitions-page.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Citations and Definitions</title>
+</head>
+<body>
+    <h1>Common Terms</h1>
+    <p><dfn>Web Development</dfn> é o processo de criação e manutenção de websites e aplicações web.</p>
+    <blockquote>
+        "A melhor maneira de prever o futuro é inventá-lo."
+        <cite>Alan Kay</cite>
+    </blockquote>
+</body>
+</html>
+```
+
+### Exercise 4: Headings and Horizontal Rules
+```html
+<!-- headings-horizontal-rules-page.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Structure</title>
+</head>
+<body>
+    <h1>Understanding Headings</h1>
+    <h2>Segundo Nível de Cabeçalho</h2>
+    <hr />
+    <h3>Terceiro Nível de Cabeçalho</h3>
+    <hr />
+    <h4>Quarto Nível de Cabeçalho</h4>
+    <hr />
+</body>
+</html>
+```
+
+### Exercise 5: Quotation and Strikethrough
+```html
+<!-- quotation-strikethrough-page.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emphasizing Words</title>
+</head>
+<body>
+    <h1>Quotes and Corrections</h1>
+    <blockquote>
+        "O conhecimento é poder, mas o conhecimento aplicado é ainda mais poderoso."
+    </blockquote>
+    <p>Este texto contém uma <s>palavra riscada</s> para demonstrar correção. Também podemos usar <del>texto deletado</del> para o mesmo efeito.</p>
+</body>
+</html>
+```
+
+### Exercise 6: Superscript and Subscript
+```html
+<!-- superscript-subscript-page.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mathematical Expressions</title>
+</head>
+<body>
+    <h1>Formulas</h1>
+    <p>A fórmula química da água é H<sub>2</sub>O, onde o número 2 está em subscrito. Em matemática, podemos expressar potências como 2<sup>3</sup> = 8, onde o 3 está em sobrescrito.</p>
+</body>
+</html>
+```
+
+### Exercise 7: Managing White Space
+```html
+<!-- white-space-page.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>White Space in HTML</title>
+</head>
+<body>
+    <h1>Understanding White Space</h1>
+    <p>Este é o primeiro parágrafo.</p>
+    <p>Este é o segundo parágrafo, separado automaticamente pelo navegador.</p>
+    <p>Aqui temos uma quebra de linha forçada<br />usando a tag br.</p>
+    <p>Múltiplos     espaços     são     colapsados em um único espaço pelo HTML.</p>
+</body>
+</html>
+```
+
+### Exercise 8: Create a List
+```html
+<!-- list-page.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Favorite Fruits</title>
+</head>
+<body>
+    <h1>Fruits I Love</h1>
+    <ul>
+        <li>Maçã</li>
+        <li>Banana</li>
+        <li>Laranja</li>
+        <li>Morango</li>
+        <li>Uva</li>
+    </ul>
+    
+    <h2>Frutas que quero experimentar:</h2>
+    <ol>
+        <li>Pitaya</li>
+        <li>Lichia</li>
+        <li>Rambutan</li>
+    </ol>
+</body>
+</html>
+```
+
+### Exercise 9: Adding Images and Links
+```html
+<!-- image-link-page.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Favorite Places</title>
+</head>
+<body>
+    <h1>Places I Want to Visit</h1>
+    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400" alt="Beautiful mountain landscape" width="400" height="250" />
+    <p>Conheça mais destinos incríveis em: <a href="https://www.tripadvisor.com.br" target="_blank">TripAdvisor</a></p>
+</body>
+</html>
+```
+
+### Exercise 10: Abbreviations
+```html
+<!-- abbreviations-page.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Understanding Abbreviations</title>
+</head>
+<body>
+    <h1>Common Abbreviations</h1>
+    <p><abbr title="HyperText Markup Language">HTML</abbr> significa HyperText Markup Language, que é a linguagem de marcação padrão para criar páginas web.</p>
+    <p>Outras abreviações comuns incluem: <abbr title="Cascading Style Sheets">CSS</abbr>, <abbr title="JavaScript">JS</abbr>, e <abbr title="Application Programming Interface">API</abbr>.</p>
+</body>
+</html>
+```
+
+## Create Directory: lists
+
+### Exercise 11: Definition Lists
+```html
+<!-- definition-list-page.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glossary of Terms</title>
+</head>
+<body>
+    <h1>Key Terms</h1>
+    <dl>
+        <dt>HTML</dt>
+        <dd>HyperText Markup Language - linguagem de marcação para criar páginas web</dd>
+        
+        <dt>CSS</dt>
+        <dd>Cascading Style Sheets - linguagem para estilizar elementos HTML</dd>
+        
+        <dt>JavaScript</dt>
+        <dd>Linguagem de programação para adicionar interatividade às páginas web</dd>
+    </dl>
+</body>
+</html>
+```
+
+### Exercise 12: Example of an HTML Element
+```html
+<!-- example-page.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Element Examples</title>
+</head>
+<body>
+    <h1>Example of an HTML Element</h1>
+    <p>Para criar um parágrafo em HTML, usamos a tag <code>&lt;p&gt;</code>. Exemplo: <code>&lt;p&gt;Este é um parágrafo&lt;/p&gt;</code></p>
+</body>
+</html>
+```
+
+### Exercise 13: Nested Lists
+```html
+<!-- nested-list-page.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Favorite Activities</title>
+</head>
+<body>
+    <h1>Activities</h1>
+    <ul>
+        <li>Programação
+            <ol>
+                <li>Estudar HTML</li>
+                <li>Praticar CSS</li>
+                <li>Aprender JavaScript</li>
+            </ol>
+        </li>
+        <li>Esportes
+            <ol>
+                <li>Correr pela manhã</li>
+                <li>Jogar futebol</li>
+                <li>Ir à academia</li>
+            </ol>
+        </li>
+        <li>Leitura
+            <ol>
+                <li>Ler livros técnicos</li>
+                <li>Acompanhar blogs</li>
+                <li>Estudar documentação</li>
+            </ol>
+        </li>
+    </ul>
+</body>
+</html>
+```
+
+### Exercise 14: Ordered Lists
+```html
+<!-- ordered-list-page.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Steps to Bake a Cake</title>
+</head>
+<body>
+    <h1>Baking a Cake</h1>
+    <ol>
+        <li>Pré-aqueça o forno a 180°C</li>
+        <li>Misture os ingredientes secos em uma tigela</li>
+        <li>Bata os ovos com açúcar até formar um creme</li>
+        <li>Adicione os ingredientes úmidos aos secos</li>
+        <li>Despeje a massa na forma untada</li>
+        <li>Asse por 30-40 minutos</li>
+        <li>Deixe esfriar antes de desenformar</li>
+    </ol>
+</body>
+</html>
+```
+
+### Exercise 15: Unordered Lists
+```html
+<!-- unordered-list-page.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grocery List</title>
+</head>
+<body>
+    <h1>Items I Need to Buy</h1>
+    <ul>
+        <li>Leite</li>
+        <li>Pão</li>
+        <li>Ovos</li>
+        <li>Frutas</li>
+        <li>Verduras</li>
+        <li>Arroz</li>
+        <li>Feijão</li>
+        <li>Carne</li>
+    </ul>
+</body>
+</html>
+```
+
+## Create Directory: tables
+
+### Exercise 16: Basic Table Structure
+```html
+<!-- basic-table.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Table Structure</title>
+</head>
+<body>
+    <h1>My Favorite Books</h1>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Title</th>
+                <th>Author</th>
+                <th>Year</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Clean Code</td>
+                <td>Robert C. Martin</td>
+                <td>2008</td>
+            </tr>
+            <tr>
+                <td>The Pragmatic Programmer</td>
+                <td>David Thomas</td>
+                <td>1999</td>
+            </tr>
+            <tr>
+                <td>JavaScript: The Good Parts</td>
+                <td>Douglas Crockford</td>
+                <td>2008</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
+```
+
+### Exercise 17: Border and Background
+```html
+<!-- border-background-table.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Styled Table</title>
+</head>
+<body>
+    <h1>Grocery List</h1>
+    <table border="2" bgcolor="#f0f0f0">
+        <tr>
+            <th>Item</th>
+            <th>Quantity</th>
+            <th>Price</th>
+        </tr>
+        <tr>
+            <td>Leite</td>
+            <td>1 litro</td>
+            <td>R$ 4,50</td>
+        </tr>
+        <tr>
+            <td>Pão</td>
+            <td>1 unidade</td>
+            <td>R$ 6,00</td>
+        </tr>
+        <tr>
+            <td>Ovos</td>
+            <td>1 dúzia</td>
+            <td>R$ 8,00</td>
+        </tr>
+        <tr>
+            <td>Maçã</td>
+            <td>1 kg</td>
+            <td>R$ 7,00</td>
+        </tr>
+        <tr>
+            <td>Arroz</td>
+            <td>1 kg</td>
+            <td>R$ 5,50</td>
+        </tr>
+    </table>
+</body>
+</html>
+```
+
+### Exercise 18: Long Tables
+```html
+<!-- long-table.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Long Table Example</title>
+</head>
+<body>
+    <h1>Monthly Expenses</h1>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Category</th>
+                <th>Janeiro</th>
+                <th>Fevereiro</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Rent</td>
+                <td>R$ 1200</td>
+                <td>R$ 1200</td>
+            </tr>
+            <tr>
+                <td>Utilities</td>
+                <td>R$ 200</td>
+                <td>R$ 180</td>
+            </tr>
+            <tr>
+                <td>Food</td>
+                <td>R$ 600</td>
+                <td>R$ 650</td>
+            </tr>
+            <tr>
+                <td>Entertainment</td>
+                <td>R$ 300</td>
+                <td>R$ 250</td>
+            </tr>
+            <tr>
+                <td>Transportation</td>
+                <td>R$ 150</td>
+                <td>R$ 170</td>
+            </tr>
+            <tr>
+                <td>Health</td>
+                <td>R$ 100</td>
+                <td>R$ 120</td>
+            </tr>
+            <tr>
+                <td>Education</td>
+                <td>R$ 400</td>
+                <td>R$ 400</td>
+            </tr>
+            <tr>
+                <td>Shopping</td>
+                <td>R$ 200</td>
+                <td>R$ 300</td>
+            </tr>
+            <tr>
+                <td>Insurance</td>
+                <td>R$ 80</td>
+                <td>R$ 80</td>
+            </tr>
+            <tr>
+                <td>Savings</td>
+                <td>R$ 500</td>
+                <td>R$ 600</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
+```
+
+### Exercise 19: Spanning Columns
+```html
+<!-- spanning-columns-table.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spanning Columns in a Table</title>
+</head>
+<body>
+    <h1>Class Schedule</h1>
+    <table border="1">
+        <tr>
+            <th colspan="6">Horário das Aulas - Semana</th>
+        </tr>
+        <tr>
+            <th>Horário</th>
+            <th>Segunda</th>
+            <th>Terça</th>
+            <th>Quarta</th>
+            <th>Quinta</th>
+            <th>Sexta</th>
+        </tr>
+        <tr>
+            <td>08:00-10:00</td>
+            <td>HTML</td>
+            <td>CSS</td>
+            <td>JavaScript</td>
+            <td>React</td>
+            <td>Projeto</td>
+        </tr>
+        <tr>
+            <td>10:00-12:00</td>
+            <td>CSS</td>
+            <td>JavaScript</td>
+            <td>React</td>
+            <td>Projeto</td>
+            <td>Revisão</td>
+        </tr>
+    </table>
+</body>
+</html>
+```
+
+### Exercise 20: Spanning Rows
+```html
+<!-- spanning-rows-table.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spanning Rows in a Table</title>
+</head>
+<body>
+    <h1>Team Members</h1>
+    <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>Responsibility</th>
+        </tr>
+        <tr>
+            <td rowspan="3">João Silva</td>
+            <td>Frontend Development</td>
+        </tr>
+        <tr>
+            <td>UI/UX Design</td>
+        </tr>
+        <tr>
+            <td>Project Management</td>
+        </tr>
+        <tr>
+            <td>Maria Santos</td>
+            <td>Backend Development</td>
+        </tr>
+        <tr>
+            <td>Pedro Costa</td>
+            <td>Quality Assurance</td>
+        </tr>
+    </table>
+</body>
+</html>
+```
+
+### Exercise 21: Table Headings
+```html
+<!-- table-headings.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semantically Structured Table</title>
+</head>
+<body>
+    <h1>Sales Report</h1>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Product</th>
+                <th>Q1</th>
+                <th>Q2</th>
+                <th>Q3</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Laptops</td>
+                <td>150</td>
+                <td>180</td>
+                <td>200</td>
+            </tr>
+            <tr>
+                <td>Smartphones</td>
+                <td>300</td>
+                <td>350</td>
+                <td>400</td>
+            </tr>
+            <tr>
+                <td>Tablets</td>
+                <td>80</td>
+                <td>90</td>
+                <td>100</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td><strong>Total</strong></td>
+                <td><strong>530</strong></td>
+                <td><strong>620</strong></td>
+                <td><strong>700</strong></td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>
+```
+
+### Exercise 22: Width and Spacing
+```html
+<!-- width-spacing-table.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table Width and Spacing Example</title>
+</head>
+<body>
+    <h1>Restaurant Menu</h1>
+    <table border="1" width="80%" cellspacing="5">
+        <tr>
+            <th>Dish</th>
+            <th>Description</th>
+            <th>Price</th>
+        </tr>
+        <tr>
+            <td>Pizza Margherita</td>
+            <td>Molho de tomate, mussarela e manjericão</td>
+            <td>R$ 35,00</td>
+        </tr>
+        <tr>
+            <td>Lasanha Bolonhesa</td>
+            <td>Massa com molho bolonhesa e queijo</td>
+            <td>R$ 28,00</td>
+        </tr>
+        <tr>
+            <td>Salada Caesar</td>
+            <td>Alface, croutons, parmesão e molho caesar</td>
+            <td>R$ 22,00</td>
+        </tr>
+        <tr>
+            <td>Hambúrguer Artesanal</td>
+            <td>Pão, carne, queijo, alface e tomate</td>
+            <td>R$ 25,00</td>
+        </tr>
+        <tr>
+            <td>Risotto de Camarão</td>
+            <td>Arroz arbóreo com camarões e temperos</td>
+            <td>R$ 42,00</td>
+        </tr>
+    </table>
+</body>
+</html>
+```
+
+## Create Directory: addImages
+
+### Exercise 23: Adding Images
+```html
+<!-- adding-images.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+</head>
+<body>
+    <h1>My Favorite Places</h1>
+    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=300" alt="Beautiful mountain landscape" width="300" height="200" />
+    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=300" alt="Tropical beach with palm trees" width="300" height="200" />
+    <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=300" alt="City skyline at night" width="300" height="200" />
+</body>
+</html>
+```
+
+### Exercise 24: Aligning Images Horizontally
+```html
+<!-- aligning-images-horizontal.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horizontal Image Alignment</title>
+</head>
+<body>
+    <h1>Tropical Destinations</h1>
+    <div style="display: flex; gap: 10px; justify-content: center;">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=200" alt="Tropical beach 1" width="200" height="150" />
+        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=200" alt="Tropical beach 2" width="200" height="150" />
+        <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=200" alt="Tropical beach 3" width="200" height="150" />
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=200" alt="Tropical beach 4" width="200" height="150" />
+    </div>
+</body>
+</html>
+```
+
+### Exercise 25: Aligning Images Vertically
+```html
+<!-- aligning-images-vertical.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vertical Image Alignment</title>
+</head>
+<body>
+    <h1>Wildlife Conservation</h1>
+    <div style="display: flex; flex-direction: column; align-items: center; gap: 15px;">
+        <img src="https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?w=300" alt="Lion in savanna" width="300" height="200" />
+        <img src="https://images.unsplash.com/photo-1551969014-7d2c4cddf0b6?w=300" alt="Elephant in nature" width="300" height="200" />
+        <img src="https://images.unsplash.com/photo-1549366021-9f761d040a94?w=300" alt="Penguin colony" width="300" height="200" />
+    </div>
+</body>
+</html>
+```
+
+### Exercise 26: Examining Images on the Web
+```html
+<!-- examining-images.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inspecting Web Images</title>
+</head>
+<body>
+    <h1>Image Sources</h1>
+    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4" alt="Mountain landscape from Unsplash" width="300" height="200" />
+    <img src="https://picsum.photos/300/200" alt="Random image from Lorem Picsum" width="300" height="200" />
+    <img src="https://via.placeholder.com/300x200/0000FF/FFFFFF?text=Placeholder" alt="Blue placeholder image" width="300" height="200" />
+    
+    <p>Para encontrar as URLs das imagens, utilizei diferentes fontes públicas:</p>
+    <ul>
+        <li><strong>Unsplash:</strong> Usei uma imagem gratuita com src, alt, width e height definidos</li>
+        <li><strong>Lorem Picsum:</strong> Serviço que gera imagens aleatórias com dimensões especificadas</li>
+        <li><strong>Placeholder.com:</strong> Permite criar imagens de placeholder personalizadas</li>
+    </ul>
+    <p>Em todas as imagens utilizei os atributos: src (fonte), alt (texto alternativo), width (largura) e height (altura).</p>
+</body>
+</html>
+```
+
+### Exercise 28: Using `<figure>` and `<figcaption>`
+```html
+<!-- figure-caption.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Figures and Captions</title>
+</head>
+<body>
+    <h1>Artworks</h1>
+    
+    <figure>
+        <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=400" alt="Abstract painting with vibrant colors" width="400" height="300" />
+        <figcaption>Pintura abstrata moderna com cores vibrantes e formas geométricas</figcaption>
+    </figure>
+    
+    <figure>
+        <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400" alt="Classical sculpture in marble" width="400" height="300" />
+        <figcaption>Escultura clássica em mármore representando a arte renascentista</figcaption>
+    </figure>
+</body>
+</html>
+```
+
+### Exercise 29: Setting Height and Width of Images
+```html
+<!-- image-size.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Setting Image Size</title>
+</head>
+<body>
+    <h1>Size Adjustments</h1>
+    
+    <h2>Imagem pequena (150x100):</h2>
+    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4" alt="Small landscape" width="150" height="100" />
+    
+    <h2>Imagem média (300x200):</h2>
+    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4" alt="Medium landscape" width="300" height="200" />
+    
+    <h2>Imagem grande (500x350):</h2>
+    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4" alt="Large landscape" width="500" height="350" />
+</body>
+</html>
+```
+
+### Exercise 30: Adding HTML5 Audio
+```html
+
+<!-- adding-video.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Examples</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .video-container {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        
+        video {
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            border-radius: 8px;
+        }
+        
+        .video-description {
+            margin-top: 15px;
+            color: #666;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <h1>Inspirational Videos</h1>
+    
+    <div class="video-container">
+        <h2>Exemplo de Vídeo HTML5:</h2>
+        <video controls>
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+            <source src="https://www.w3schools.com/html/mov_bbb.ogg" type="video/ogg">
+            Seu navegador não suporta o elemento de vídeo HTML5.
+        </video>
+        
+        <div class="video-description">
+            <p><strong>Sobre este vídeo:</strong> Este é um exemplo de vídeo incorporado usando a tag <code>&lt;video&gt;</code> do HTML5.</p>
+            <p>O player inclui controles nativos que permitem:</p>
+            <ul>
+                <li>Reproduzir e pausar o vídeo</li>
+                <li>Controlar o volume</li>
+                <li>Navegar pela linha do tempo</li>
+                <li>Visualizar em tela cheia</li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="video-container">
+        <h2>Vídeo com Configurações Adicionais:</h2>
+        <video controls width="600" height="400" poster="https://via.placeholder.com/600x400/4CAF50/FFFFFF?text=Clique+para+Reproduzir">
+            <source src="https://www.w3schools.com/html/movie.mp4" type="video/mp4">
+            <source src="https://www.w3schools.com/html/movie.ogg" type="video/ogg">
+            Seu navegador não suporta o elemento de vídeo HTML5.
+        </video>
+        
+        <div class="video-description">
+            <p><strong>Funcionalidades adicionais:</strong></p>
+            <ul>
+                <li><code>controls</code> - Adiciona controles de reprodução</li>
+                <li><code>width</code> e <code>height</code> - Define dimensões específicas</li>
+                <li><code>poster</code> - Imagem exibida antes da reprodução</li>
+                <li>Múltiplas fontes para compatibilidade com diferentes navegadores</li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="video-container">
+        <h2>Como Utilizar a Tag Video:</h2>
+        <pre style="background: #f8f8f8; padding: 15px; border-radius: 5px; overflow-x: auto;">
+&lt;video controls&gt;
+    &lt;source src="video.mp4" type="video/mp4"&gt;
+    &lt;source src="video.ogg" type="video/ogg"&gt;
+    Mensagem para navegadores que não suportam vídeo
+&lt;/video&gt;</pre>
+    </div>
+</body>
+</html>
